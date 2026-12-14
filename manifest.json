@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "anchors_found": "23/23",
+    "claims": 23,
+    "claims_harness": 7,
+    "claims_source": 11,
+    "claims_unsupported": 1,
+    "claims_untestable": 4,
+    "findings": 9,
+    "harness_fail": 0,
+    "harness_pass": 182,
+    "harness_untestable": 4,
+    "treasury_term_hits": 0
+  },
+  "files_in_sha256sums": 12,
+  "harness_summary": "SUMMARY pass=182 fail=0 untestable=4",
+  "pinned_commit": "0085a1ff885d6a446369cf73a4430f75af22be55",
+  "primary_digest": "54dc3d4b870f1b3db37bac1440f04e76119d2f2d273305cff73195e386a30bf1",
+  "primary_digest_definition": "sha256(SHA256SUMS file)",
+  "upstream": "https://github.com/postfiatorg/postfiatd.git"
+}
